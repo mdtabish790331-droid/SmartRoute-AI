@@ -1,0 +1,8 @@
+{
+  "_help": "Yahan har toll plaza ka CURRENT car (ek taraf) ka rate rupaye mein likho. Naam bilkul toll_plazas.json jaisa hona chahiye. null ya missing matlab rate abhi pata nahi. Rate NHAI/FASTag ki official jaankari se confirm karke hi bharo.",
+  "rates": {
+    "Dankuni": null,
+    "Palsit": null,
+    "Banskopa": null
+  }
+}

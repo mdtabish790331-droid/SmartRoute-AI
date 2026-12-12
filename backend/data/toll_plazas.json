@@ -1,0 +1,2715 @@
+{
+ "_info": "NHAI toll plaza LOCATIONS (2020 snapshot). Source: github.com/ajitccdc/toll-plazas-india (scraped from NHAI Toll Information System). Purane rates jaan-boojhkar hata diye hain. Naye/band hue plaza is list mein galat ho sakte hain.",
+ "plazas": [
+  {
+   "name": "Thakurtola (End of Durg Bypass)",
+   "lat": 21.117914,
+   "lon": 81.122298
+  },
+  {
+   "name": "Bankapur",
+   "lat": 14.90999,
+   "lon": 75.2798
+  },
+  {
+   "name": "Hirebagewadi",
+   "lat": 15.76311,
+   "lon": 74.64785
+  },
+  {
+   "name": "Durg Bypass (Dhamdanaka)",
+   "lat": 21.214518,
+   "lon": 81.287962
+  },
+  {
+   "name": "Hattargi",
+   "lat": 16.1433,
+   "lon": 74.51696
+  },
+  {
+   "name": "Kognoli",
+   "lat": 16.5422,
+   "lon": 74.31825
+  },
+  {
+   "name": "Tundla",
+   "lat": 27.218247,
+   "lon": 78.272821
+  },
+  {
+   "name": "Brahamarakotlu",
+   "lat": 12.875095,
+   "lon": 75.003849
+  },
+  {
+   "name": "Cable Stayed Naini Bridge",
+   "lat": 25.41629,
+   "lon": 81.861017
+  },
+  {
+   "name": "Bassi",
+   "lat": 25.033921,
+   "lon": 74.817676
+  },
+  {
+   "name": "Aroli",
+   "lat": 25.09118,
+   "lon": 75.199063
+  },
+  {
+   "name": "Dhaneshwar",
+   "lat": 25.072621,
+   "lon": 75.598467
+  },
+  {
+   "name": "Fatehpur",
+   "lat": 25.122,
+   "lon": 76.572806
+  },
+  {
+   "name": "Simliya",
+   "lat": 25.170089,
+   "lon": 76.130552
+  },
+  {
+   "name": "Omallur",
+   "lat": 11.72034,
+   "lon": 78.07338
+  },
+  {
+   "name": "Nathakkarai",
+   "lat": 11.592809,
+   "lon": 78.780812
+  },
+  {
+   "name": "Veeracholapuram (West)",
+   "lat": 11.736464,
+   "lon": 79.010409
+  },
+  {
+   "name": "Palayam (Dharmapuri)",
+   "lat": 12.00643,
+   "lon": 78.08042
+  },
+  {
+   "name": "Rasampalayan",
+   "lat": 11.193895,
+   "lon": 78.103219
+  },
+  {
+   "name": "Nemili (Sriperumbudur)",
+   "lat": 12.982155,
+   "lon": 79.968944
+  },
+  {
+   "name": "Joya",
+   "lat": 28.836176,
+   "lon": 78.420749
+  },
+  {
+   "name": "Khalghat -MP/Maharashtra Border(Sendhwa, Jamli)",
+   "lat": 21.75667,
+   "lon": 75.156824
+  },
+  {
+   "name": "Boothakudi",
+   "lat": 10.64127,
+   "lon": 78.581277
+  },
+  {
+   "name": "Chittampatti",
+   "lat": 9.989594,
+   "lon": 78.244086
+  },
+  {
+   "name": "Banglore - Neelamangla",
+   "lat": 13.090749,
+   "lon": 77.400004
+  },
+  {
+   "name": "Chalageri",
+   "lat": 14.556778,
+   "lon": 75.728025
+  },
+  {
+   "name": "Choundha",
+   "lat": 26.467309,
+   "lon": 78.010916
+  },
+  {
+   "name": "Brijghat",
+   "lat": 28.767149,
+   "lon": 78.110043
+  },
+  {
+   "name": "Usaka ( Chamari)",
+   "lat": 26.036608,
+   "lon": 79.577976
+  },
+  {
+   "name": "Indore Dewas  (Indore Bypass)",
+   "lat": 22.822692,
+   "lon": 75.938208
+  },
+  {
+   "name": "Dasna",
+   "lat": 28.684924,
+   "lon": 77.522471
+  },
+  {
+   "name": "Siwaya",
+   "lat": 29.095601,
+   "lon": 77.710995
+  },
+  {
+   "name": "Daffi",
+   "lat": 25.248275,
+   "lon": 82.994017
+  },
+  {
+   "name": "Mohania",
+   "lat": 25.19093,
+   "lon": 83.559544
+  },
+  {
+   "name": "Sasaram",
+   "lat": 24.957125,
+   "lon": 83.954997
+  },
+  {
+   "name": "Anantram",
+   "lat": 26.594931,
+   "lon": 79.268034
+  },
+  {
+   "name": "Tendua (Gorakhpur Bypass)",
+   "lat": 26.724015,
+   "lon": 83.274398
+  },
+  {
+   "name": "Barajore (Bara)",
+   "lat": 26.386389,
+   "lon": 80.021485
+  },
+  {
+   "name": "Bharudi",
+   "lat": 21.805381,
+   "lon": 70.663976
+  },
+  {
+   "name": "Pithadiya",
+   "lat": 22.082642,
+   "lon": 70.781004
+  },
+  {
+   "name": "Choryasi",
+   "lat": 21.303367,
+   "lon": 72.95418
+  },
+  {
+   "name": "Anewadi",
+   "lat": 17.810312,
+   "lon": 73.971381
+  },
+  {
+   "name": "Mettupatti",
+   "lat": 11.66167,
+   "lon": 78.330768
+  },
+  {
+   "name": "Doddakarenahalli (Neelmangala )",
+   "lat": 13.068175,
+   "lon": 77.3606
+  },
+  {
+   "name": "Thirumandurai",
+   "lat": 11.396808,
+   "lon": 78.99356
+  },
+  {
+   "name": "Paduna",
+   "lat": 24.271438,
+   "lon": 73.67379
+  },
+  {
+   "name": "Patas",
+   "lat": 18.424491,
+   "lon": 74.466193
+  },
+  {
+   "name": "Thandikhui",
+   "lat": 32.607394,
+   "lon": 74.944346
+  },
+  {
+   "name": "Daroda",
+   "lat": 20.450467,
+   "lon": 78.755153
+  },
+  {
+   "name": "Samakhiyali",
+   "lat": 23.308555,
+   "lon": 70.49059
+  },
+  {
+   "name": "Kelapur",
+   "lat": 20.019307,
+   "lon": 78.54022
+  },
+  {
+   "name": "Nandgaon Peth",
+   "lat": 20.951008,
+   "lon": 77.788359
+  },
+  {
+   "name": "Mundiyar",
+   "lat": 25.208647,
+   "lon": 77.136059
+  },
+  {
+   "name": "Raksha",
+   "lat": 25.461841,
+   "lon": 78.451052
+  },
+  {
+   "name": "Ramnagar",
+   "lat": 25.278913,
+   "lon": 77.614165
+  },
+  {
+   "name": "Athur (Tindivanam)",
+   "lat": 12.346862,
+   "lon": 79.779856
+  },
+  {
+   "name": "Vanagaram (Chennai Bypass)",
+   "lat": 13.043526,
+   "lon": 80.149598
+  },
+  {
+   "name": "Mandawnagar",
+   "lat": 26.810525,
+   "lon": 82.731283
+  },
+  {
+   "name": "Surapattu (Chennai Bypass II)",
+   "lat": 13.136678,
+   "lon": 80.181624
+  },
+  {
+   "name": "Paranur (Chengalpet)",
+   "lat": 12.723887,
+   "lon": 79.981917
+  },
+  {
+   "name": "Nallur",
+   "lat": 13.216958,
+   "lon": 80.169353
+  },
+  {
+   "name": "Allonia",
+   "lat": 22.269661,
+   "lon": 79.54517
+  },
+  {
+   "name": "Eliyarpathi",
+   "lat": 9.78299,
+   "lon": 78.094492
+  },
+  {
+   "name": "Pudurpandiyapuram",
+   "lat": 8.862935,
+   "lon": 78.117106
+  },
+  {
+   "name": "Guna Bypass",
+   "lat": 24.620413,
+   "lon": 77.26147
+  },
+  {
+   "name": "Malthone",
+   "lat": 24.322069,
+   "lon": 78.526217
+  },
+  {
+   "name": "Badarpur",
+   "lat": 28.476208,
+   "lon": 77.305485
+  },
+  {
+   "name": "Titarpani",
+   "lat": 23.233839,
+   "lon": 79.047247
+  },
+  {
+   "name": "Gurau (Semra Atikabad)",
+   "lat": 26.996524,
+   "lon": 78.777334
+  },
+  {
+   "name": "Jajau (Old Baretha)",
+   "lat": 26.931976,
+   "lon": 77.933397
+  },
+  {
+   "name": "Vaiguntham",
+   "lat": 11.513282,
+   "lon": 77.923946
+  },
+  {
+   "name": "Makhel",
+   "lat": 23.490457,
+   "lon": 70.942745
+  },
+  {
+   "name": "Vijaymangalmam",
+   "lat": 11.245714,
+   "lon": 77.519702
+  },
+  {
+   "name": "Bhiladi",
+   "lat": 24.143855,
+   "lon": 71.977168
+  },
+  {
+   "name": "Kumbalam",
+   "lat": 9.89525,
+   "lon": 76.313542
+  },
+  {
+   "name": "Varahi",
+   "lat": 23.791263,
+   "lon": 71.427652
+  },
+  {
+   "name": "Velanchettiyur",
+   "lat": 10.699008,
+   "lon": 77.932875
+  },
+  {
+   "name": "Krishnagiri",
+   "lat": 12.544583,
+   "lon": 78.201132
+  },
+  {
+   "name": "Vikravandi(Villupuram)",
+   "lat": 12.024441,
+   "lon": 79.538059
+  },
+  {
+   "name": "Pallikonda",
+   "lat": 12.905829,
+   "lon": 78.951686
+  },
+  {
+   "name": "Morattandi",
+   "lat": 11.983278,
+   "lon": 79.78836
+  },
+  {
+   "name": "Vaniyambadi",
+   "lat": 12.648554,
+   "lon": 78.5833
+  },
+  {
+   "name": "Nanguneri",
+   "lat": 8.527035,
+   "lon": 77.663289
+  },
+  {
+   "name": "Kodai Road",
+   "lat": 10.194488,
+   "lon": 77.909317
+  },
+  {
+   "name": "Ludhawai",
+   "lat": 27.178509,
+   "lon": 77.416845
+  },
+  {
+   "name": "Etturvattam",
+   "lat": 9.385445,
+   "lon": 77.914347
+  },
+  {
+   "name": "Kappalur",
+   "lat": 9.844294,
+   "lon": 78.011209
+  },
+  {
+   "name": "Salaipudhur",
+   "lat": 8.975702,
+   "lon": 77.774608
+  },
+  {
+   "name": "Paliyekkara",
+   "lat": 10.442868,
+   "lon": 76.260179
+  },
+  {
+   "name": "Valavanthankottai",
+   "lat": 10.744371,
+   "lon": 78.834044
+  },
+  {
+   "name": "Karbylu (Bellur Cross)",
+   "lat": 12.962828,
+   "lon": 76.765205
+  },
+  {
+   "name": "Pudukottai (Vagaikulam)",
+   "lat": 8.755472,
+   "lon": 78.065264
+  },
+  {
+   "name": "Samayapuram",
+   "lat": 10.92937,
+   "lon": 78.744056
+  },
+  {
+   "name": "Sengurichi",
+   "lat": 11.706434,
+   "lon": 79.322335
+  },
+  {
+   "name": "Korai",
+   "lat": 27.114895,
+   "lon": 77.715981
+  },
+  {
+   "name": "Khalghat  (Indore - Khalghat)",
+   "lat": 22.173782,
+   "lon": 75.456797
+  },
+  {
+   "name": "Parsoni Khem",
+   "lat": 26.451663,
+   "lon": 85.022711
+  },
+  {
+   "name": "Kishangarh (Badgaon)",
+   "lat": 26.595329,
+   "lon": 74.939169
+  },
+  {
+   "name": "Maithi",
+   "lat": 26.112648,
+   "lon": 85.564827
+  },
+  {
+   "name": "Tatiyawas",
+   "lat": 27.089775,
+   "lon": 75.7415
+  },
+  {
+   "name": "Chiddan",
+   "lat": 31.617167,
+   "lon": 74.692378
+  },
+  {
+   "name": "Dappar",
+   "lat": 30.527449,
+   "lon": 76.813037
+  },
+  {
+   "name": "Gogunda (Jaswantgarh)",
+   "lat": 24.766166,
+   "lon": 73.523999
+  },
+  {
+   "name": "Kurali (Behrampur)",
+   "lat": 30.842218,
+   "lon": 76.568495
+  },
+  {
+   "name": "Jojro Ka Khera",
+   "lat": 25.082922,
+   "lon": 74.624379
+  },
+  {
+   "name": "Kedi",
+   "lat": 26.104125,
+   "lon": 74.685331
+  },
+  {
+   "name": "Khandi Obari",
+   "lat": 23.993636,
+   "lon": 73.627895
+  },
+  {
+   "name": "Narayanpura",
+   "lat": 24.613529,
+   "lon": 74.233079
+  },
+  {
+   "name": "Malera",
+   "lat": 24.712368,
+   "lon": 73.093755
+  },
+  {
+   "name": "Ghoti",
+   "lat": 19.708905,
+   "lon": 73.614819
+  },
+  {
+   "name": "Vaghasia",
+   "lat": 22.42301,
+   "lon": 71.088805
+  },
+  {
+   "name": "Lakhanpur/ Rajbagh",
+   "lat": 32.382605,
+   "lon": 75.598788
+  },
+  {
+   "name": "Dhumiyani",
+   "lat": 21.751451,
+   "lon": 70.326793
+  },
+  {
+   "name": "Chandwad",
+   "lat": 20.325014,
+   "lon": 74.210751
+  },
+  {
+   "name": "Khedshivapur",
+   "lat": 18.331385,
+   "lon": 73.85252
+  },
+  {
+   "name": "Baswant (Pimplegaon)",
+   "lat": 20.141701,
+   "lon": 73.976492
+  },
+  {
+   "name": "Sendurwafa",
+   "lat": 21.088119,
+   "lon": 80.032855
+  },
+  {
+   "name": "Shirpur",
+   "lat": 21.319718,
+   "lon": 74.889291
+  },
+  {
+   "name": "Gondhkhairi/ Kondhali",
+   "lat": 21.137001,
+   "lon": 78.89666
+  },
+  {
+   "name": "Chandimandir",
+   "lat": 30.738834,
+   "lon": 76.897977
+  },
+  {
+   "name": "Dighal",
+   "lat": 28.776746,
+   "lon": 76.621688
+  },
+  {
+   "name": "Dhilwan",
+   "lat": 31.499318,
+   "lon": 75.323065
+  },
+  {
+   "name": "Gangaycha Jatt",
+   "lat": 28.275006,
+   "lon": 76.613363
+  },
+  {
+   "name": "Nijjarpura",
+   "lat": 31.577704,
+   "lon": 74.997072
+  },
+  {
+   "name": "Panipat Elevated",
+   "lat": 29.433664,
+   "lon": 76.97014
+  },
+  {
+   "name": "Gharaunda (Karnal)",
+   "lat": 29.584373,
+   "lon": 76.978792
+  },
+  {
+   "name": "Sambhu(Ghaggar)",
+   "lat": 30.403832,
+   "lon": 76.736825
+  },
+  {
+   "name": "Ladowal",
+   "lat": 30.990725,
+   "lon": 75.790082
+  },
+  {
+   "name": "Karanja (Ghadge)",
+   "lat": 21.162103,
+   "lon": 78.399287
+  },
+  {
+   "name": "Srinagar",
+   "lat": 28.00548,
+   "lon": 77.332377
+  },
+  {
+   "name": "Mahuvan",
+   "lat": 27.337188,
+   "lon": 77.737458
+  },
+  {
+   "name": "Lalanagar",
+   "lat": 25.266948,
+   "lon": 82.491513
+  },
+  {
+   "name": "Salemgarh",
+   "lat": 26.631703,
+   "lon": 84.238336
+  },
+  {
+   "name": "Muziana Hetim",
+   "lat": 26.733855,
+   "lon": 83.808555
+  },
+  {
+   "name": "Chaukadi",
+   "lat": 26.781312,
+   "lon": 82.417008
+  },
+  {
+   "name": "Katoghan",
+   "lat": 25.749487,
+   "lon": 81.170481
+  },
+  {
+   "name": "Gurapalli",
+   "lat": 19.638154,
+   "lon": 85.140017
+  },
+  {
+   "name": "Srirampur",
+   "lat": 20.678864,
+   "lon": 86.165581
+  },
+  {
+   "name": "Gudipada (Old Gangapada)",
+   "lat": 20.20348,
+   "lon": 85.668597
+  },
+  {
+   "name": "Sergarh",
+   "lat": 21.429889,
+   "lon": 86.836645
+  },
+  {
+   "name": "Panikholi",
+   "lat": 20.897746,
+   "lon": 86.21625
+  },
+  {
+   "name": "Manguli",
+   "lat": 20.540387,
+   "lon": 85.96387
+  },
+  {
+   "name": "Krishnavaram",
+   "lat": 17.215448,
+   "lon": 82.1107
+  },
+  {
+   "name": "Rolmamda",
+   "lat": 19.28019,
+   "lon": 78.409222
+  },
+  {
+   "name": "Manoharabad",
+   "lat": 17.801103,
+   "lon": 78.471683
+  },
+  {
+   "name": "Gamjal",
+   "lat": 19.026592,
+   "lon": 78.362705
+  },
+  {
+   "name": "Pippalwada",
+   "lat": 19.781093,
+   "lon": 78.565772
+  },
+  {
+   "name": "Pundag",
+   "lat": 23.542635,
+   "lon": 85.503153
+  },
+  {
+   "name": "Sikandra",
+   "lat": 26.944488,
+   "lon": 76.557567
+  },
+  {
+   "name": "Rajadhok",
+   "lat": 26.859184,
+   "lon": 76.105596
+  },
+  {
+   "name": "Amoli",
+   "lat": 27.101301,
+   "lon": 77.090874
+  },
+  {
+   "name": "Thikariya (Jaipur)",
+   "lat": 26.843328,
+   "lon": 75.615578
+  },
+  {
+   "name": "Barkheda (Chandlai)",
+   "lat": 26.68816,
+   "lon": 75.904726
+  },
+  {
+   "name": "Sonwa (Sonva)",
+   "lat": 26.109852,
+   "lon": 75.744832
+  },
+  {
+   "name": "Lambiya Kalan",
+   "lat": 25.593841,
+   "lon": 74.594839
+  },
+  {
+   "name": "Hoskote",
+   "lat": 13.059436,
+   "lon": 77.770734
+  },
+  {
+   "name": "Bagepalli",
+   "lat": 13.793094,
+   "lon": 77.764384
+  },
+  {
+   "name": "Kirasave",
+   "lat": 12.958304,
+   "lon": 76.623563
+  },
+  {
+   "name": "Shanthigrama",
+   "lat": 12.982709,
+   "lon": 76.228913
+  },
+  {
+   "name": "Bann",
+   "lat": 32.838928,
+   "lon": 74.940536
+  },
+  {
+   "name": "Harsa Mansar",
+   "lat": 32.058621,
+   "lon": 75.614278
+  },
+  {
+   "name": "Arjunali",
+   "lat": 19.361481,
+   "lon": 73.165874
+  },
+  {
+   "name": "Mansar (Kamptee - Kanhan Bypass)/ Tekadi",
+   "lat": 21.382332,
+   "lon": 79.253327
+  },
+  {
+   "name": "Borkhedi (Nagpur ByPass)",
+   "lat": 20.85612,
+   "lon": 78.963632
+  },
+  {
+   "name": "Laling (Dhule)",
+   "lat": 20.833054,
+   "lon": 74.754192
+  },
+  {
+   "name": "Vanana",
+   "lat": 21.664929,
+   "lon": 69.709536
+  },
+  {
+   "name": "Ait",
+   "lat": 25.879908,
+   "lon": 79.210298
+  },
+  {
+   "name": "Vighakhet",
+   "lat": 24.789564,
+   "lon": 78.448812
+  },
+  {
+   "name": "Khemana",
+   "lat": 24.241335,
+   "lon": 72.462709
+  },
+  {
+   "name": "Laxmipuram",
+   "lat": 18.05799,
+   "lon": 83.52111
+  },
+  {
+   "name": "Raje(Old Naraur)",
+   "lat": 26.225984,
+   "lon": 86.153489
+  },
+  {
+   "name": "Chilakapalem",
+   "lat": 18.273462,
+   "lon": 83.807965
+  },
+  {
+   "name": "Indalwai",
+   "lat": 18.538266,
+   "lon": 78.239734
+  },
+  {
+   "name": "Sardewadi / Indapur",
+   "lat": 18.844903,
+   "lon": 73.09453
+  },
+  {
+   "name": "Itunja (Barabhari)",
+   "lat": 27.503818,
+   "lon": 80.752729
+  },
+  {
+   "name": "Ahmadpur",
+   "lat": 26.858314,
+   "lon": 81.422445
+  },
+  {
+   "name": "Ronahi",
+   "lat": 26.763728,
+   "lon": 82.006302
+  },
+  {
+   "name": "Nawabganj",
+   "lat": 26.623172,
+   "lon": 80.694765
+  },
+  {
+   "name": "Shahjahanpur",
+   "lat": 27.99978,
+   "lon": 76.430522
+  },
+  {
+   "name": "Manoharpur",
+   "lat": 27.30564,
+   "lon": 75.953513
+  },
+  {
+   "name": "Daulatpura",
+   "lat": 27.086899,
+   "lon": 75.834557
+  },
+  {
+   "name": "Raikal",
+   "lat": 17.005867,
+   "lon": 78.194493
+  },
+  {
+   "name": "Shakhapur",
+   "lat": 16.535645,
+   "lon": 77.944453
+  },
+  {
+   "name": "Gudur (Hyd-Yadgiri)",
+   "lat": 17.485724,
+   "lon": 78.8217
+  },
+  {
+   "name": "Pullur",
+   "lat": 15.887742,
+   "lon": 78.016978
+  },
+  {
+   "name": "Vempadu",
+   "lat": 17.397831,
+   "lon": 82.67582
+  },
+  {
+   "name": "Panthangi",
+   "lat": 17.232887,
+   "lon": 78.960464
+  },
+  {
+   "name": "Paschim Madati",
+   "lat": 26.568967,
+   "lon": 88.275366
+  },
+  {
+   "name": "Rampura",
+   "lat": 22.24076,
+   "lon": 87.39207
+  },
+  {
+   "name": "Rasoiya Dhamna",
+   "lat": 24.3234,
+   "lon": 85.3881
+  },
+  {
+   "name": "Ghanghri",
+   "lat": 24.030104,
+   "lon": 85.948614
+  },
+  {
+   "name": "Keesara",
+   "lat": 16.718077,
+   "lon": 80.324314
+  },
+  {
+   "name": "Kaza",
+   "lat": 16.3856,
+   "lon": 80.53367
+  },
+  {
+   "name": "Budhanam",
+   "lat": 14.059589,
+   "lon": 79.894624
+  },
+  {
+   "name": "Marur",
+   "lat": 14.499817,
+   "lon": 77.631127
+  },
+  {
+   "name": "Debra",
+   "lat": 22.397144,
+   "lon": 87.522855
+  },
+  {
+   "name": "Sonapetya",
+   "lat": 22.335479,
+   "lon": 87.869477
+  },
+  {
+   "name": "Bellupada",
+   "lat": 19.111282,
+   "lon": 84.699281
+  },
+  {
+   "name": "Madapam",
+   "lat": 18.377344,
+   "lon": 84.000528
+  },
+  {
+   "name": "Aganampudi",
+   "lat": 17.685435,
+   "lon": 83.149931
+  },
+  {
+   "name": "Balgudar",
+   "lat": 25.250014,
+   "lon": 86.034744
+  },
+  {
+   "name": "Saukala",
+   "lat": 24.599579,
+   "lon": 84.70284
+  },
+  {
+   "name": "Ponnambalapatti",
+   "lat": 10.536361,
+   "lon": 78.257067
+  },
+  {
+   "name": "Main Toll (Panchvati colony) (Sheela Nagar)",
+   "lat": 17.713856,
+   "lon": 83.212186
+  },
+  {
+   "name": "Kasaba (Bijapur)",
+   "lat": 16.786741,
+   "lon": 75.739648
+  },
+  {
+   "name": "Venkatachalam (Old Nellore)",
+   "lat": 14.312218,
+   "lon": 79.916296
+  },
+  {
+   "name": "Undavariya/ Sirohi",
+   "lat": 24.633512,
+   "lon": 72.907078
+  },
+  {
+   "name": "Indore Dewas (Indore side)",
+   "lat": 22.959586,
+   "lon": 76.084165
+  },
+  {
+   "name": "Nathavalasa/ Vizianagaram",
+   "lat": 18.057967,
+   "lon": 83.521081
+  },
+  {
+   "name": "Pottipadu",
+   "lat": 16.572341,
+   "lon": 80.862502
+  },
+  {
+   "name": "Kalaparru",
+   "lat": 16.676408,
+   "lon": 81.022129
+  },
+  {
+   "name": "Sullurpet",
+   "lat": 13.744936,
+   "lon": 79.990993
+  },
+  {
+   "name": "Sunambatti (Musunuru)",
+   "lat": 14.851896,
+   "lon": 79.987757
+  },
+  {
+   "name": "Bolapalli",
+   "lat": 15.886754,
+   "lon": 80.070843
+  },
+  {
+   "name": "Tanguturu",
+   "lat": 15.358166,
+   "lon": 80.040105
+  },
+  {
+   "name": "Kasepalli",
+   "lat": 15.061783,
+   "lon": 77.630325
+  },
+  {
+   "name": "Tasawade",
+   "lat": 17.365756,
+   "lon": 74.122928
+  },
+  {
+   "name": "Kini",
+   "lat": 16.876705,
+   "lon": 74.2983
+  },
+  {
+   "name": "Amakathadu",
+   "lat": 15.48468,
+   "lon": 77.897632
+  },
+  {
+   "name": "Bhalgam (Belgaum)",
+   "lat": 23.912341,
+   "lon": 71.783991
+  },
+  {
+   "name": "Laxmannath",
+   "lat": 13.1955,
+   "lon": 77.652944
+  },
+  {
+   "name": "Varwade",
+   "lat": 17.957588,
+   "lon": 75.331066
+  },
+  {
+   "name": "Gwalior Bypass (Mehra)",
+   "lat": 26.197589,
+   "lon": 78.240691
+  },
+  {
+   "name": "Surajbari",
+   "lat": 23.233738,
+   "lon": 70.689457
+  },
+  {
+   "name": "Sawaleshwar",
+   "lat": 17.764629,
+   "lon": 75.75589
+  },
+  {
+   "name": "Chitora",
+   "lat": 23.725268,
+   "lon": 78.809133
+  },
+  {
+   "name": "Bakoli",
+   "lat": 23.780036,
+   "lon": 79.464288
+  },
+  {
+   "name": "Guilalu",
+   "lat": 14.053778,
+   "lon": 76.560573
+  },
+  {
+   "name": "Karjeevanhalli",
+   "lat": 13.612918,
+   "lon": 76.953866
+  },
+  {
+   "name": "Navayuga Devanahalli / Sadahalli / Pujanahalli",
+   "lat": 13.19355,
+   "lon": 77.649812
+  },
+  {
+   "name": "Kaythsandra/Tumkur/Chokkanahalli",
+   "lat": 13.302065,
+   "lon": 77.161956
+  },
+  {
+   "name": "Kherki Daula",
+   "lat": 28.395604,
+   "lon": 76.98176
+  },
+  {
+   "name": "Palsit",
+   "lat": 23.178722,
+   "lon": 88.026395
+  },
+  {
+   "name": "Badauri",
+   "lat": 26.126972,
+   "lon": 80.585425
+  },
+  {
+   "name": "Nivedita Setu",
+   "lat": 22.654373,
+   "lon": 88.325118
+  },
+  {
+   "name": "Dankuni",
+   "lat": 22.698891,
+   "lon": 88.288862
+  },
+  {
+   "name": "Jaladhulagori (Dhulagarh)",
+   "lat": 22.57319,
+   "lon": 88.181739
+  },
+  {
+   "name": "Surjapur",
+   "lat": 25.933485,
+   "lon": 87.843205
+  },
+  {
+   "name": "Beliyad",
+   "lat": 23.763627,
+   "lon": 86.79803
+  },
+  {
+   "name": "Hariabara",
+   "lat": 26.152636,
+   "lon": 87.445216
+  },
+  {
+   "name": "Barsoni",
+   "lat": 25.804671,
+   "lon": 87.59074
+  },
+  {
+   "name": "Kharik",
+   "lat": 25.385796,
+   "lon": 87.01154
+  },
+  {
+   "name": "Maranga",
+   "lat": 25.728646,
+   "lon": 87.458249
+  },
+  {
+   "name": "Boriach",
+   "lat": 20.885548,
+   "lon": 73.052162
+  },
+  {
+   "name": "Bhagwada",
+   "lat": 20.43495,
+   "lon": 72.917204
+  },
+  {
+   "name": "Charoti",
+   "lat": 19.890544,
+   "lon": 72.942644
+  },
+  {
+   "name": "Khaniwade",
+   "lat": 19.520454,
+   "lon": 72.916883
+  },
+  {
+   "name": "Dahar",
+   "lat": 29.31922,
+   "lon": 76.918442
+  },
+  {
+   "name": "Makrauli Kalan",
+   "lat": 28.944307,
+   "lon": 76.609736
+  },
+  {
+   "name": "Asanpur",
+   "lat": 26.299831,
+   "lon": 86.630217
+  },
+  {
+   "name": "Hebbalu",
+   "lat": 14.375564,
+   "lon": 76.106875
+  },
+  {
+   "name": "Chennasamudram",
+   "lat": 12.910943,
+   "lon": 79.40121
+  },
+  {
+   "name": "Songir",
+   "lat": 21.050995,
+   "lon": 74.785116
+  },
+  {
+   "name": "IGI Airport",
+   "lat": 28.543853,
+   "lon": 77.115435
+  },
+  {
+   "name": "Shahapur",
+   "lat": 15.357898,
+   "lon": 76.312781
+  },
+  {
+   "name": "Vanagari",
+   "lat": 16.290681,
+   "lon": 75.923324
+  },
+  {
+   "name": "BharthanKarjan",
+   "lat": 22.015027,
+   "lon": 73.115049
+  },
+  {
+   "name": "Deingpasoh",
+   "lat": 25.648846,
+   "lon": 92.047612
+  },
+  {
+   "name": "Thirupparaithurai",
+   "lat": 10.885791,
+   "lon": 78.557668
+  },
+  {
+   "name": "Manavasi",
+   "lat": 10.930934,
+   "lon": 78.215268
+  },
+  {
+   "name": "Lechchumanapatti",
+   "lat": 10.624244,
+   "lon": 78.747767
+  },
+  {
+   "name": "Vantada",
+   "lat": 23.61615,
+   "lon": 73.254472
+  },
+  {
+   "name": "Kathpur",
+   "lat": 23.410181,
+   "lon": 72.828618
+  },
+  {
+   "name": "Lambalakudi",
+   "lat": 10.299776,
+   "lon": 78.770713
+  },
+  {
+   "name": "Ahmedabad Vadodra Expressways",
+   "lat": 22.975844,
+   "lon": 72.650399
+  },
+  {
+   "name": "Attibele (BETL)",
+   "lat": 12.776883,
+   "lon": 77.777119
+  },
+  {
+   "name": "Neelamangala  - Tumkur /Kulumepalya",
+   "lat": 13.114638,
+   "lon": 77.37463
+  },
+  {
+   "name": "Elevated Section/ Electronic City",
+   "lat": 12.847667,
+   "lon": 77.670866
+  },
+  {
+   "name": "Nagarhalla",
+   "lat": 16.292989,
+   "lon": 75.921069
+  },
+  {
+   "name": "Gabbur (MoRTH)",
+   "lat": 15.318834,
+   "lon": 75.139696
+  },
+  {
+   "name": "Narendra (MoRTH)",
+   "lat": 15.488902,
+   "lon": 74.969857
+  },
+  {
+   "name": "Pamban Bridge (MoRTH)",
+   "lat": 9.283225,
+   "lon": 79.215127
+  },
+  {
+   "name": "Kalia Bhomora Bridge (MoRTH)",
+   "lat": 26.567367,
+   "lon": 92.869461
+  },
+  {
+   "name": "Gangadhar Bridge (MoRTH)",
+   "lat": 26.149881,
+   "lon": 89.811537
+  },
+  {
+   "name": "Baggad (MoRTH)",
+   "lat": 25.592575,
+   "lon": 73.904897
+  },
+  {
+   "name": "Bagaliya (MoRTH)",
+   "lat": 25.884014,
+   "lon": 74.160275
+  },
+  {
+   "name": "Bagodara (MoRTH)",
+   "lat": 22.620565,
+   "lon": 72.161496
+  },
+  {
+   "name": "Kharpada (MoRTH)",
+   "lat": 18.844713,
+   "lon": 73.094525
+  },
+  {
+   "name": "Jia Bridge (MoRTH)",
+   "lat": 31.898237,
+   "lon": 77.148301
+  },
+  {
+   "name": "Savitri (MoRTH)",
+   "lat": 18.084885,
+   "lon": 73.462503
+  },
+  {
+   "name": "Nashirabad (MoRTH)",
+   "lat": 21.013505,
+   "lon": 75.670495
+  },
+  {
+   "name": "Fekri (MoRTH)",
+   "lat": 21.039996,
+   "lon": 75.829168
+  },
+  {
+   "name": "Kharegaon (MoRTH)",
+   "lat": 19.2121,
+   "lon": 73.006946
+  },
+  {
+   "name": "Moshi (MoRTH)",
+   "lat": 18.605613,
+   "lon": 73.823404
+  },
+  {
+   "name": "Parvati Bridge (MoRTH)",
+   "lat": 23.471246,
+   "lon": 77.071876
+  },
+  {
+   "name": "Chandloi/ Rajgurunagar (MoRTH)",
+   "lat": 18.844296,
+   "lon": 73.881986
+  },
+  {
+   "name": "Ashoka DSC Katni bypass (MoRTH)",
+   "lat": 23.888883,
+   "lon": 80.384806
+  },
+  {
+   "name": "Kawdipath (MoRTH)",
+   "lat": 18.493223,
+   "lon": 73.992593
+  },
+  {
+   "name": "Kasurdi (MoRTH)",
+   "lat": 18.48286,
+   "lon": 74.234706
+  },
+  {
+   "name": "Koshta (MoRTH)",
+   "lat": 24.550197,
+   "lon": 81.346796
+  },
+  {
+   "name": "Kardha (MoRTH)",
+   "lat": 21.139568,
+   "lon": 79.675405
+  },
+  {
+   "name": "Tiwasa (MoRTH)",
+   "lat": 21.086207,
+   "lon": 78.066995
+  },
+  {
+   "name": "Nardana (MoRTH)",
+   "lat": 21.181762,
+   "lon": 74.823119
+  },
+  {
+   "name": "Baretha (MoRTH)",
+   "lat": 26.320743,
+   "lon": 78.272518
+  },
+  {
+   "name": "Wadakbal (MoRTH)",
+   "lat": 17.534301,
+   "lon": 75.880075
+  },
+  {
+   "name": "Barahi (MoRTH)",
+   "lat": 26.683159,
+   "lon": 78.917937
+  },
+  {
+   "name": "Bamanbore (MoRTH)",
+   "lat": 22.409684,
+   "lon": 71.015587
+  },
+  {
+   "name": "Patancheru (Prograssive Construction Toll) (MoRTH)",
+   "lat": 17.523428,
+   "lon": 78.273342
+  },
+  {
+   "name": "Rawason Bridge (MoRTH)",
+   "lat": 29.842349,
+   "lon": 78.19098
+  },
+  {
+   "name": "Nandghat Bridge (MoRTH)",
+   "lat": 21.766145,
+   "lon": 81.812198
+  },
+  {
+   "name": "Kharun (MoRTH)",
+   "lat": 21.252543,
+   "lon": 81.536664
+  },
+  {
+   "name": "Kosa Nala (MoRTH)",
+   "lat": 21.204731,
+   "lon": 81.337106
+  },
+  {
+   "name": "Kundannur (MoRTH)",
+   "lat": 9.94307,
+   "lon": 76.318202
+  },
+  {
+   "name": "Akkulam (MoRTH)",
+   "lat": 8.520122,
+   "lon": 76.89465
+  },
+  {
+   "name": "Varapuzha Bridge (MoRTH)",
+   "lat": 10.074058,
+   "lon": 76.28012
+  },
+  {
+   "name": "Bhatwada (Godhra)",
+   "lat": 22.792886,
+   "lon": 73.842871
+  },
+  {
+   "name": "Chollang",
+   "lat": 31.623756,
+   "lon": 75.640462
+  },
+  {
+   "name": "Chillakallu",
+   "lat": 16.885015,
+   "lon": 80.160654
+  },
+  {
+   "name": "Korlaphadu",
+   "lat": 17.159677,
+   "lon": 79.474848
+  },
+  {
+   "name": "Hitnal",
+   "lat": 15.323649,
+   "lon": 76.303646
+  },
+  {
+   "name": "Madrak",
+   "lat": 27.804002,
+   "lon": 78.087022
+  },
+  {
+   "name": "Baros",
+   "lat": 27.346247,
+   "lon": 78.032201
+  },
+  {
+   "name": "Khairabad (Karondi)",
+   "lat": 27.558744,
+   "lon": 80.661034
+  },
+  {
+   "name": "Pithai",
+   "lat": 22.413798,
+   "lon": 72.957428
+  },
+  {
+   "name": "Vavadikhurd",
+   "lat": 22.792571,
+   "lon": 73.533274
+  },
+  {
+   "name": "Mulbagal",
+   "lat": 13.148469,
+   "lon": 78.290548
+  },
+  {
+   "name": "Kishorpur (Chandermore)",
+   "lat": 24.563182,
+   "lon": 88.019993
+  },
+  {
+   "name": "Gopgram (Shibpur)",
+   "lat": 24.150449,
+   "lon": 88.18629
+  },
+  {
+   "name": "Babina",
+   "lat": 25.216966,
+   "lon": 78.464471
+  },
+  {
+   "name": "Dahalapara",
+   "lat": 26.476288,
+   "lon": 90.712054
+  },
+  {
+   "name": "Niyamatpur Ekrotiya",
+   "lat": 28.814182,
+   "lon": 78.902248
+  },
+  {
+   "name": "Thriyakhetal",
+   "lat": 28.480289,
+   "lon": 79.283886
+  },
+  {
+   "name": "Guabari",
+   "lat": 26.476592,
+   "lon": 89.756535
+  },
+  {
+   "name": "Fulara",
+   "lat": 22.043538,
+   "lon": 79.418722
+  },
+  {
+   "name": "Chikhalikala",
+   "lat": 21.841921,
+   "lon": 78.433316
+  },
+  {
+   "name": "Jungawani",
+   "lat": 22.377896,
+   "lon": 79.151021
+  },
+  {
+   "name": "Jaitpur",
+   "lat": 22.548497,
+   "lon": 79.600413
+  },
+  {
+   "name": "Dakhina Sekhpur",
+   "lat": 26.524482,
+   "lon": 81.066094
+  },
+  {
+   "name": "Kelwad",
+   "lat": 21.471322,
+   "lon": 78.8726
+  },
+  {
+   "name": "Chullimada Hamlet (Pampampallam)",
+   "lat": 10.81311,
+   "lon": 76.798051
+  },
+  {
+   "name": "Aliyapur",
+   "lat": 26.069752,
+   "lon": 80.163011
+  },
+  {
+   "name": "Khanna",
+   "lat": 25.543293,
+   "lon": 80.060095
+  },
+  {
+   "name": "Baragarh (Barhaguda)",
+   "lat": 21.35447,
+   "lon": 83.681021
+  },
+  {
+   "name": "Ponnarimangalam",
+   "lat": 10.010336,
+   "lon": 76.257977
+  },
+  {
+   "name": "Ladpalwan",
+   "lat": 32.197881,
+   "lon": 75.533697
+  },
+  {
+   "name": "Waryam Nangal",
+   "lat": 31.731947,
+   "lon": 75.041365
+  },
+  {
+   "name": "Deederganj",
+   "lat": 25.570828,
+   "lon": 85.247807
+  },
+  {
+   "name": "Akhepura",
+   "lat": 27.50603,
+   "lon": 75.348401
+  },
+  {
+   "name": "Milanpur",
+   "lat": 21.864457,
+   "lon": 77.961508
+  },
+  {
+   "name": "Khambara",
+   "lat": 21.693812,
+   "lon": 78.387824
+  },
+  {
+   "name": "Patanswangi",
+   "lat": 21.343724,
+   "lon": 79.009038
+  },
+  {
+   "name": "Gegal",
+   "lat": 26.551347,
+   "lon": 74.780202
+  },
+  {
+   "name": "Pipalaz",
+   "lat": 26.158466,
+   "lon": 74.371725
+  },
+  {
+   "name": "Gadoi",
+   "lat": 21.425234,
+   "lon": 70.295437
+  },
+  {
+   "name": "Dari",
+   "lat": 20.961287,
+   "lon": 70.334349
+  },
+  {
+   "name": "Raha(Saragaon)",
+   "lat": 26.245678,
+   "lon": 92.541521
+  },
+  {
+   "name": "Daboka",
+   "lat": 26.114657,
+   "lon": 92.875479
+  },
+  {
+   "name": "Nazira Khat",
+   "lat": 26.100258,
+   "lon": 91.879125
+  },
+  {
+   "name": "Mandal (Vyara)",
+   "lat": 21.134676,
+   "lon": 73.478511
+  },
+  {
+   "name": "Bhatia",
+   "lat": 21.190249,
+   "lon": 72.869085
+  },
+  {
+   "name": "Luharali",
+   "lat": 28.497746,
+   "lon": 77.629298
+  },
+  {
+   "name": "Somna",
+   "lat": 28.062821,
+   "lon": 77.946047
+  },
+  {
+   "name": "Lakholi",
+   "lat": 21.20296,
+   "lon": 81.905328
+  },
+  {
+   "name": "Sundar Nagar",
+   "lat": 21.229353,
+   "lon": 81.607029
+  },
+  {
+   "name": "Raipur",
+   "lat": 26.063535,
+   "lon": 74.05947
+  },
+  {
+   "name": "Indranagar",
+   "lat": 25.828286,
+   "lon": 73.45492
+  },
+  {
+   "name": "Birami",
+   "lat": 25.371114,
+   "lon": 73.201486
+  },
+  {
+   "name": "Uthamam",
+   "lat": 25.033571,
+   "lon": 72.94353
+  },
+  {
+   "name": "Gaddurur",
+   "lat": 13.194218,
+   "lon": 78.545197
+  },
+  {
+   "name": "WEPL Mathani",
+   "lat": 21.139545,
+   "lon": 79.365105
+  },
+  {
+   "name": "Runni",
+   "lat": 26.373615,
+   "lon": 85.493984
+  },
+  {
+   "name": "S V Puram",
+   "lat": 13.525577,
+   "lon": 79.532925
+  },
+  {
+   "name": "Pattaraiperumbudur (temporary TP)",
+   "lat": 13.150776,
+   "lon": 79.834675
+  },
+  {
+   "name": "Paat Sahanipur (Pipli)",
+   "lat": 20.137113,
+   "lon": 85.83902
+  },
+  {
+   "name": "Methoon",
+   "lat": 24.420042,
+   "lon": 76.503896
+  },
+  {
+   "name": "Kaniyur",
+   "lat": 11.012827,
+   "lon": 77.073181
+  },
+  {
+   "name": "Mokha",
+   "lat": 22.934663,
+   "lon": 69.801655
+  },
+  {
+   "name": "Eethakota",
+   "lat": 16.715205,
+   "lon": 81.827876
+  },
+  {
+   "name": "Unguturu",
+   "lat": 16.823729,
+   "lon": 81.430664
+  },
+  {
+   "name": "Chagalmarri",
+   "lat": 14.979577,
+   "lon": 78.574764
+  },
+  {
+   "name": "Palempalli",
+   "lat": 14.513518,
+   "lon": 78.79121
+  },
+  {
+   "name": "Pahammawlein",
+   "lat": 25.99328,
+   "lon": 91.860491
+  },
+  {
+   "name": "Rohad",
+   "lat": 28.754563,
+   "lon": 76.795216
+  },
+  {
+   "name": "Kishorpura",
+   "lat": 25.17025,
+   "lon": 76.130522
+  },
+  {
+   "name": "Mandawada (Gomati)",
+   "lat": 25.20385,
+   "lon": 73.814701
+  },
+  {
+   "name": "Negadiya",
+   "lat": 25.704011,
+   "lon": 74.061836
+  },
+  {
+   "name": "Surathkal",
+   "lat": 12.993098,
+   "lon": 74.792333
+  },
+  {
+   "name": "Bhiknoor",
+   "lat": 18.205251,
+   "lon": 78.398261
+  },
+  {
+   "name": "Kunwarpur",
+   "lat": 25.674873,
+   "lon": 82.32499
+  },
+  {
+   "name": "Nuruddinpur",
+   "lat": 26.035838,
+   "lon": 81.43825
+  },
+  {
+   "name": "Chuipali",
+   "lat": 21.299829,
+   "lon": 82.94286
+  },
+  {
+   "name": "Dhank",
+   "lat": 21.226901,
+   "lon": 82.422438
+  },
+  {
+   "name": "Vasad",
+   "lat": 22.453254,
+   "lon": 73.070539
+  },
+  {
+   "name": "Radhvanaj (Kheda)",
+   "lat": 22.715971,
+   "lon": 72.740887
+  },
+  {
+   "name": "Madina Korsan",
+   "lat": 28.927049,
+   "lon": 76.442169
+  },
+  {
+   "name": "Ramayana",
+   "lat": 29.100833,
+   "lon": 75.885093
+  },
+  {
+   "name": "Para",
+   "lat": 25.788339,
+   "lon": 74.338933
+  },
+  {
+   "name": "Saidpur Patedha",
+   "lat": 25.802861,
+   "lon": 85.283461
+  },
+  {
+   "name": "Lilamba",
+   "lat": 26.084278,
+   "lon": 74.001389
+  },
+  {
+   "name": "Aaini",
+   "lat": 27.292105,
+   "lon": 81.54465
+  },
+  {
+   "name": "Gulalpurva",
+   "lat": 27.825548,
+   "lon": 81.527252
+  },
+  {
+   "name": "Sonvay (Indore - Khalghat)",
+   "lat": 22.607365,
+   "lon": 75.794134
+  },
+  {
+   "name": "Chalakwadi",
+   "lat": 19.170738,
+   "lon": 74.074993
+  },
+  {
+   "name": "Hivargaon Pavsa",
+   "lat": 19.516452,
+   "lon": 74.201583
+  },
+  {
+   "name": "Nimbaniya Ki Dhani (Bayatu)",
+   "lat": 25.865638,
+   "lon": 71.616734
+  },
+  {
+   "name": "Gundmi",
+   "lat": 13.47641,
+   "lon": 74.713082
+  },
+  {
+   "name": "Hazamady",
+   "lat": 13.108245,
+   "lon": 74.784562
+  },
+  {
+   "name": "Talapady",
+   "lat": 12.75958,
+   "lon": 74.874087
+  },
+  {
+   "name": "Kadthal",
+   "lat": 16.985586,
+   "lon": 78.50172
+  },
+  {
+   "name": "Konetipuram",
+   "lat": 16.608082,
+   "lon": 78.677722
+  },
+  {
+   "name": "Chinthapally",
+   "lat": 17.471578,
+   "lon": 79.980527
+  },
+  {
+   "name": "Lakshmipur",
+   "lat": 24.822455,
+   "lon": 87.966864
+  },
+  {
+   "name": "Chakseherdi (Gajol) Bagsarai",
+   "lat": 25.195872,
+   "lon": 88.182566
+  },
+  {
+   "name": "Mahanth Maniyari",
+   "lat": 26.038799,
+   "lon": 85.447437
+  },
+  {
+   "name": "Govindpur",
+   "lat": 25.590289,
+   "lon": 85.875945
+  },
+  {
+   "name": "Konder",
+   "lat": 26.537213,
+   "lon": 77.086068
+  },
+  {
+   "name": "Chila Chond",
+   "lat": 26.613002,
+   "lon": 77.515359
+  },
+  {
+   "name": "Raibha",
+   "lat": 27.177493,
+   "lon": 77.811532
+  },
+  {
+   "name": "Mada",
+   "lat": 33.024637,
+   "lon": 75.252118
+  },
+  {
+   "name": "Nashri",
+   "lat": 33.174771,
+   "lon": 75.303421
+  },
+  {
+   "name": "Banthadi",
+   "lat": 27.275167,
+   "lon": 74.351659
+  },
+  {
+   "name": "Tamdoli",
+   "lat": 26.870978,
+   "lon": 74.293475
+  },
+  {
+   "name": "Rupa Kheda",
+   "lat": 25.110565,
+   "lon": 73.988241
+  },
+  {
+   "name": "Mujras",
+   "lat": 25.274995,
+   "lon": 74.492879
+  },
+  {
+   "name": "SixML",
+   "lat": 29.810574,
+   "lon": 73.875389
+  },
+  {
+   "name": "Lasedi",
+   "lat": 28.712002,
+   "lon": 75.481566
+  },
+  {
+   "name": "Dhadhar",
+   "lat": 28.329757,
+   "lon": 75.05592
+  },
+  {
+   "name": "Shobhasar",
+   "lat": 27.76326,
+   "lon": 74.723371
+  },
+  {
+   "name": "Rapur",
+   "lat": 14.210397,
+   "lon": 79.560418
+  },
+  {
+   "name": "Chintalapalem",
+   "lat": 13.788513,
+   "lon": 79.589622
+  },
+  {
+   "name": "Badava",
+   "lat": 16.850428,
+   "lon": 80.633633
+  },
+  {
+   "name": "Shenbagampettai",
+   "lat": 10.158744,
+   "lon": 78.651128
+  },
+  {
+   "name": "Jasnathnagar",
+   "lat": 26.308858,
+   "lon": 72.914295
+  },
+  {
+   "name": "Motisar (Khanori)",
+   "lat": 26.570811,
+   "lon": 72.327192
+  },
+  {
+   "name": "Morani (Pokaran)",
+   "lat": 26.889721,
+   "lon": 71.981819
+  },
+  {
+   "name": "Mekalavaripalli",
+   "lat": 15.412411,
+   "lon": 79.497541
+  },
+  {
+   "name": "Raviguntapalli",
+   "lat": 15.197922,
+   "lon": 79.450868
+  },
+  {
+   "name": "Brahmanapalli",
+   "lat": 14.736039,
+   "lon": 79.049052
+  },
+  {
+   "name": "Hasanpur (Sainkul)",
+   "lat": 21.147001,
+   "lon": 86.117538
+  },
+  {
+   "name": "Khantaghar (Dhenkikote)",
+   "lat": 21.508544,
+   "lon": 85.826198
+  },
+  {
+   "name": "Banajodi (Padmapur)",
+   "lat": 21.710167,
+   "lon": 85.5836
+  },
+  {
+   "name": "Khadda",
+   "lat": 24.522264,
+   "lon": 81.365223
+  },
+  {
+   "name": "Sonvarsaa",
+   "lat": 24.395853,
+   "lon": 81.802372
+  },
+  {
+   "name": "Landhari",
+   "lat": 29.292067,
+   "lon": 75.648213
+  },
+  {
+   "name": "Narwana",
+   "lat": 29.578554,
+   "lon": 76.088477
+  },
+  {
+   "name": "Badopatti",
+   "lat": 29.299141,
+   "lon": 75.819719
+  },
+  {
+   "name": "Chaudhriwas",
+   "lat": 28.99832,
+   "lon": 75.604417
+  },
+  {
+   "name": "Kalajhar",
+   "lat": 30.265789,
+   "lon": 76.148309
+  },
+  {
+   "name": "Badbar",
+   "lat": 30.247772,
+   "lon": 75.640226
+  },
+  {
+   "name": "Bhagan",
+   "lat": 29.060626,
+   "lon": 77.064081
+  },
+  {
+   "name": "Sosokhurd",
+   "lat": 23.548753,
+   "lon": 85.756866
+  },
+  {
+   "name": "Tand Balidih",
+   "lat": 23.668354,
+   "lon": 86.045229
+  },
+  {
+   "name": "Doli",
+   "lat": 26.062927,
+   "lon": 72.673202
+  },
+  {
+   "name": "Palaya Gandharvakottai",
+   "lat": 10.612499,
+   "lon": 79.0306
+  },
+  {
+   "name": "Mangalgi",
+   "lat": 17.745596,
+   "lon": 77.317882
+  },
+  {
+   "name": "Kamkole",
+   "lat": 17.645717,
+   "lon": 77.820114
+  },
+  {
+   "name": "Deoria",
+   "lat": 28.930785,
+   "lon": 79.475734
+  },
+  {
+   "name": "Jogipura",
+   "lat": 24.097278,
+   "lon": 76.988952
+  },
+  {
+   "name": "Pagara",
+   "lat": 24.517835,
+   "lon": 77.186491
+  },
+  {
+   "name": "Sakatpura(LHS)(Staggered)",
+   "lat": 25.155846,
+   "lon": 75.781932
+  },
+  {
+   "name": "Nayagaon(RHS) (Staggered)",
+   "lat": 25.132506,
+   "lon": 75.796565
+  },
+  {
+   "name": "Mandava",
+   "lat": 21.702698,
+   "lon": 73.059975
+  },
+  {
+   "name": "Basapuram",
+   "lat": 14.708361,
+   "lon": 78.872406
+  },
+  {
+   "name": "Nannur",
+   "lat": 15.741038,
+   "lon": 78.070783
+  },
+  {
+   "name": "Purankhedi",
+   "lat": 25.245762,
+   "lon": 77.615602
+  },
+  {
+   "name": "Banskopa",
+   "lat": 23.491222,
+   "lon": 87.376575
+  },
+  {
+   "name": "Semri",
+   "lat": 25.637124,
+   "lon": 78.875044
+  },
+  {
+   "name": "Banushi",
+   "lat": 28.941,
+   "lon": 79.8157
+  },
+  {
+   "name": "Hathitala",
+   "lat": 25.562272,
+   "lon": 71.407666
+  },
+  {
+   "name": "Bor Charnan",
+   "lat": 25.105861,
+   "lon": 71.549558
+  },
+  {
+   "name": "Harimma",
+   "lat": 27.26549,
+   "lon": 73.856074
+  },
+  {
+   "name": "Nimbi Jodha",
+   "lat": 27.30534,
+   "lon": 74.1915
+  },
+  {
+   "name": "Jindpur",
+   "lat": 25.865,
+   "lon": 80.691
+  },
+  {
+   "name": "Aihar",
+   "lat": 26.197,
+   "lon": 81.0326
+  },
+  {
+   "name": "Milk Majra",
+   "lat": 30.21128,
+   "lon": 77.194411
+  },
+  {
+   "name": "Durgamvaripalli",
+   "lat": 13.7143,
+   "lon": 78.873269
+  },
+  {
+   "name": "Buchireddypalem",
+   "lat": 14.543265,
+   "lon": 79.862348
+  },
+  {
+   "name": "DC PALLI",
+   "lat": 14.6854,
+   "lon": 79.5156
+  },
+  {
+   "name": "Leherabega",
+   "lat": 30.233092,
+   "lon": 75.102496
+  },
+  {
+   "name": "Paind",
+   "lat": 30.4,
+   "lon": 75.5
+  },
+  {
+   "name": "Bhavdeen",
+   "lat": 29.29914,
+   "lon": 75.81971
+  },
+  {
+   "name": "Halaharvi",
+   "lat": 15.818714,
+   "lon": 77.453999
+  },
+  {
+   "name": "Ramdevra",
+   "lat": 27.017578,
+   "lon": 72.019463
+  },
+  {
+   "name": "LATHI",
+   "lat": 27.029835,
+   "lon": 71.446434
+  },
+  {
+   "name": "Mudkhera",
+   "lat": 25.668,
+   "lon": 77.73
+  },
+  {
+   "name": "Panihaar",
+   "lat": 26.0978,
+   "lon": 78.0158
+  },
+  {
+   "name": "Salasar",
+   "lat": 28.00137,
+   "lon": 73.06546
+  },
+  {
+   "name": "Nokhra",
+   "lat": 27.45006,
+   "lon": 72.40303
+  },
+  {
+   "name": "Kheerwa",
+   "lat": 27.282778,
+   "lon": 72.323056
+  },
+  {
+   "name": "Khuian Malkan",
+   "lat": 29.880727,
+   "lon": 74.793736
+  },
+  {
+   "name": "Pasyih",
+   "lat": 25.4817,
+   "lon": 92.2882
+  },
+  {
+   "name": "Lomshinong",
+   "lat": 25.706,
+   "lon": 92.3756
+  },
+  {
+   "name": "Davuluru",
+   "lat": 16.412643,
+   "lon": 80.785994
+  },
+  {
+   "name": "Thiruppachethi",
+   "lat": 9.780999,
+   "lon": 78.335299
+  },
+  {
+   "name": "Mohammad Ibrahimpur",
+   "lat": 28.57982,
+   "lon": 78.795856
+  },
+  {
+   "name": "Dumberwadi",
+   "lat": 19.24404,
+   "lon": 74.013274
+  },
+  {
+   "name": "Sonho",
+   "lat": 25.924072,
+   "lon": 84.967898
+  },
+  {
+   "name": "Pokhraira",
+   "lat": 26.055956,
+   "lon": 85.182733
+  },
+  {
+   "name": "Belon",
+   "lat": 28.185965,
+   "lon": 78.363041
+  },
+  {
+   "name": "Hadawa",
+   "lat": 27.08318,
+   "lon": 83.232649
+  },
+  {
+   "name": "Chhajarsi",
+   "lat": 28.70178,
+   "lon": 77.621477
+  },
+  {
+   "name": "Bara",
+   "lat": 26.629318,
+   "lon": 81.333614
+  },
+  {
+   "name": "Asroga",
+   "lat": 26.18151,
+   "lon": 81.56264
+  },
+  {
+   "name": "Kherwasani",
+   "lat": 24.122464,
+   "lon": 80.599361
+  },
+  {
+   "name": "Bogalur",
+   "lat": 9.398195,
+   "lon": 78.71394
+  },
+  {
+   "name": "Dhoki",
+   "lat": 19.15597,
+   "lon": 74.41116
+  },
+  {
+   "name": "Majhgawan",
+   "lat": 23.48399,
+   "lon": 80.30481
+  },
+  {
+   "name": "Pathoroundi",
+   "lat": 23.24908,
+   "lon": 82.05883
+  },
+  {
+   "name": "Shahdol",
+   "lat": 23.28186,
+   "lon": 81.429282
+  },
+  {
+   "name": "Chhapra",
+   "lat": 23.657222,
+   "lon": 76.614862
+  },
+  {
+   "name": "Rojwas",
+   "lat": 23.330918,
+   "lon": 76.175973
+  },
+  {
+   "name": "Dattigaon",
+   "lat": 22.741519,
+   "lon": 74.836537
+  },
+  {
+   "name": "Methwada",
+   "lat": 22.67316,
+   "lon": 75.545744
+  },
+  {
+   "name": "Muthojipet",
+   "lat": 18.002244,
+   "lon": 79.903564
+  },
+  {
+   "name": "Amdi",
+   "lat": 26.382778,
+   "lon": 80.886389
+  },
+  {
+   "name": "Pargaon",
+   "lat": 18.63166,
+   "lon": 75.6977
+  },
+  {
+   "name": "Padalshingi",
+   "lat": 19.3181,
+   "lon": 75.7487
+  },
+  {
+   "name": "Bhokarwadi Maliwadi",
+   "lat": 19.60083,
+   "lon": 75.6152
+  },
+  {
+   "name": "Jagtara",
+   "lat": 20.604749,
+   "lon": 81.419576
+  },
+  {
+   "name": "Mashora",
+   "lat": 19.662176,
+   "lon": 81.658696
+  },
+  {
+   "name": "Badayiguda",
+   "lat": 19.161402,
+   "lon": 81.98472
+  },
+  {
+   "name": "Aksada",
+   "lat": 26.702484,
+   "lon": 82.674595
+  },
+  {
+   "name": "Chhapwa",
+   "lat": 27.2644,
+   "lon": 83.3643
+  },
+  {
+   "name": "Nainsar",
+   "lat": 26.9209,
+   "lon": 83.297
+  },
+  {
+   "name": "Mohtara",
+   "lat": 23.418277,
+   "lon": 80.078098
+  },
+  {
+   "name": "Odhaki Paipkhar",
+   "lat": 24.404862,
+   "lon": 81.079578
+  },
+  {
+   "name": "Gollaprolu",
+   "lat": 17.1387,
+   "lon": 82.2718
+  },
+  {
+   "name": "Mathur",
+   "lat": 13.1766,
+   "lon": 80.2449
+  },
+  {
+   "name": "Dilawarpur",
+   "lat": 19.099047,
+   "lon": 78.213399
+  },
+  {
+   "name": "Mandana",
+   "lat": 24.966405,
+   "lon": 75.93462
+  },
+  {
+   "name": "Kair Fakir ki Dhani",
+   "lat": 26.630978,
+   "lon": 71.205575
+  },
+  {
+   "name": "Pidhi",
+   "lat": 26.3395,
+   "lon": 82.244267
+  },
+  {
+   "name": "Aindhi",
+   "lat": 26.245278,
+   "lon": 81.593749
+  },
+  {
+   "name": "Sabli",
+   "lat": 28.160222,
+   "lon": 80.100555
+  },
+  {
+   "name": "Patgaon",
+   "lat": 26.565182,
+   "lon": 90.238792
+  },
+  {
+   "name": "Kannolli",
+   "lat": 16.786827,
+   "lon": 75.739668
+  },
+  {
+   "name": "Talmod",
+   "lat": 17.826227,
+   "lon": 76.74068
+  },
+  {
+   "name": "Phulwadi",
+   "lat": 17.79978,
+   "lon": 76.193308
+  },
+  {
+   "name": "Boharipar (Khursi)",
+   "lat": 23.047864,
+   "lon": 79.907251
+  },
+  {
+   "name": "Sehatganj",
+   "lat": 23.257753,
+   "lon": 77.638119
+  },
+  {
+   "name": "Husnapur",
+   "lat": 20.551197,
+   "lon": 78.039108
+  },
+  {
+   "name": "Belekeri",
+   "lat": 14.710895,
+   "lon": 74.293625
+  },
+  {
+   "name": "Holegadde",
+   "lat": 14.35939,
+   "lon": 74.419155
+  },
+  {
+   "name": "Shirur",
+   "lat": 13.933468,
+   "lon": 74.596623
+  },
+  {
+   "name": "Sali Bamandanga",
+   "lat": 23.629195,
+   "lon": 88.36003
+  },
+  {
+   "name": "Nawabganj (Adampur)only entry  exit lane plaza at Allahabad Bypass",
+   "lat": 25.558856,
+   "lon": 81.772125
+  },
+  {
+   "name": "Ashiv",
+   "lat": 18.127774,
+   "lon": 76.358179
+  },
+  {
+   "name": "Namkhna",
+   "lat": 21.7575,
+   "lon": 88.233611
+  },
+  {
+   "name": "Mudhipar",
+   "lat": 27.2038,
+   "lon": 77.5011
+  },
+  {
+   "name": "Bhojpuri",
+   "lat": 21.950763,
+   "lon": 82.061806
+  },
+  {
+   "name": "Haladgaon",
+   "lat": 20.857818,
+   "lon": 78.876369
+  },
+  {
+   "name": "Vadodara",
+   "lat": 22.96882,
+   "lon": 72.65872
+  }
+ ]
+}
